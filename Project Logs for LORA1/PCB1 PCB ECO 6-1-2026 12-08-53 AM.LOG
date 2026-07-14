@@ -1,0 +1,34 @@
+Removed Pin From Net: NetName=LORA_MISO Pin=C1-1
+Removed Pin From Net: NetName=LORA_SCK Pin=C1-2
+Removed Pin From Net: NetName=LORA_RST Pin=C1-3
+Removed Pin From Net: NetName=GND Pin=C1-4
+Removed Pin From Net: NetName=+3V3 Pin=C1-5
+Removed Pin From Net: NetName=LORA_NSS Pin=C1-6
+Removed Pin From Net: NetName=LORA_MOSI Pin=C1-7
+Removed Pin From Net: NetName=LORA_DIO0 Pin=C1-8
+Removed Member From Class: ClassName=Sheet1 Member=C1
+Added Component: Designator=H1(Header 4P DC 2.54)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH001310"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Header 4P XH2.54-4P Ð?c Cong"; VariantName = "[No Variations]"
+Added Component: Designator=H2(Header 4P DC 2.54)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH001310"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Header 4P XH2.54-4P Ð?c Cong"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=LORA_MISO Pin=H1-1
+Added Pin To Net: NetName=LORA_SCK Pin=H1-2
+Added Pin To Net: NetName=LORA_RST Pin=H1-3
+Added Pin To Net: NetName=GND Pin=H1-4
+Added Pin To Net: NetName=+3V3 Pin=H2-1
+Added Pin To Net: NetName=LORA_NSS Pin=H2-2
+Added Pin To Net: NetName=LORA_DIO0 Pin=H2-4
+Added Pin To Net: NetName=TAA Pin=H2-3
+Added Net: Name=TAA
+Added Member To Class: ClassName=Sheet1 Member=Component H1 Header 4P 2.54 Duc Cong
+Added Member To Class: ClassName=Sheet1 Member=Component H2 Header 4P 2.54 Duc Cong

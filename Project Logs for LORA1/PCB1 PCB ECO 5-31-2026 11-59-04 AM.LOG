@@ -1,0 +1,101 @@
+Added Component: Designator=C2(tu hoa 8mm)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH006550"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "T? Hóa 470uF 16V 8x11MM"; VariantName = "[No Variations]"
+Added Component: Designator=C3(HDR2)
+Add component (AddParameter): Name = "ComponentLink1 Description"; Value = "Manufacturer"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.we-online.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2 Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://katalog.we-online.de/em/datasheet/6130xx143121.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Created by"; Value = "Karrer Zheng"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Created Date"; Value = "29 March 2013"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "W¨¹rth Elektronik eiSos GmbH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NoPins"; Value = "02"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "partNo"; Value = "613002143121"; VariantName = "[No Variations]"
+Added Component: Designator=JP1(JP 2x3 CT)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH008647"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Jump Ðôi Cái 2.54MM 2x20P Th?ng"; VariantName = "[No Variations]"
+Added Component: Designator=LCD1(JP9-C1T)
+Add component (AddParameter): Name = "ComponentLink1 Description"; Value = "Manufacturer"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.we-online.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2 Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://katalog.we-online.de/em/datasheet/6130xx143121.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Created by"; Value = "Karrer Zheng"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Created Date"; Value = "29 March 2013"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "W¨¹rth Elektronik eiSos GmbH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NoPins"; Value = "09"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "partNo"; Value = "613009143121"; VariantName = "[No Variations]"
+Added Component: Designator=U2(MODULE_ESP32-S3-DEVKITC-1U-N8R8)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/ESP32-S3-DEVKITC-1U-N8R8/Espressif+Systems/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Espressif Systems"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "ESP32-S3-DEVKITC-1U-N8R8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/ESP32-S3-DEVKITC-1U-N8R8/Espressif+Systems/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Add Component: Footprint Not Found MODULE_3006
+Change Net Name : Old Net Name=GND New Net Name=GND_2
+Added Pin To Net: NetName=BLCK Pin=U2-J1_8
+Added Net: Name=BLCK
+Added Pin To Net: NetName=BLK Pin=LCD1-8
+Added Pin To Net: NetName=BLK Pin=U2-J3_6
+Added Net: Name=BLK
+Added Pin To Net: NetName=CS Pin=LCD1-7
+Added Pin To Net: NetName=CS Pin=U2-J3_7
+Added Net: Name=CS
+Added Pin To Net: NetName=DC Pin=LCD1-6
+Added Pin To Net: NetName=DC Pin=U2-J3_8
+Added Net: Name=DC
+Added Pin To Net: NetName=DIN Pin=U2-J1_7
+Added Net: Name=DIN
+Added Pin To Net: NetName=GND Pin=C2-2
+Added Pin To Net: NetName=GND Pin=JP1-1
+Added Pin To Net: NetName=GND Pin=JP1-6
+Added Pin To Net: NetName=GND Pin=LCD1-1
+Added Pin To Net: NetName=GND Pin=U2-GND
+Added Pin To Net: NetName=GND Pin=U2-GND
+Added Pin To Net: NetName=GND Pin=U2-GND
+Added Pin To Net: NetName=GND Pin=U2-GND
+Added Net: Name=GND
+Added Pin To Net: NetName=LRC Pin=U2-J1_9
+Added Net: Name=LRC
+Added Pin To Net: NetName=NetC3_1 Pin=C3-1
+Added Net: Name=NetC3_1
+Added Pin To Net: NetName=NetC3_2 Pin=C3-2
+Added Net: Name=NetC3_2
+Added Pin To Net: NetName=RES Pin=LCD1-5
+Added Pin To Net: NetName=RES Pin=U2-J3_15
+Added Net: Name=RES
+Added Pin To Net: NetName=SCK Pin=JP1-3
+Added Pin To Net: NetName=SCK Pin=U2-J1_5
+Added Net: Name=SCK
+Added Pin To Net: NetName=SCL Pin=LCD1-3
+Added Pin To Net: NetName=SCL Pin=U2-J3_18
+Added Net: Name=SCL
+Added Pin To Net: NetName=SDA Pin=LCD1-4
+Added Pin To Net: NetName=SDA Pin=U2-J3_17
+Added Net: Name=SDA
+Added Pin To Net: NetName=SD Pin=JP1-4
+Added Pin To Net: NetName=SD Pin=U2-J1_6
+Added Net: Name=SD
+Added Pin To Net: NetName=SW Pin=JP1-2
+Added Pin To Net: NetName=SW Pin=U2-J1_4
+Added Net: Name=SW
+Added Pin To Net: NetName=VCC Pin=C2-1
+Added Pin To Net: NetName=VCC Pin=JP1-5
+Added Pin To Net: NetName=VCC Pin=LCD1-2
+Added Pin To Net: NetName=VCC Pin=U2-VCC
+Added Pin To Net: NetName=VCC Pin=U2-VCC
+Added Net: Name=VCC
+Added Member To Class: ClassName=Sheet1 Member=Component C2 470uF
+Added Member To Class: ClassName=Sheet1 Member=Component C3 Header2
+Added Member To Class: ClassName=Sheet1 Member=Component JP1 JP 2x3 2.54
+Added Member To Class: ClassName=Sheet1 Member=Component LCD1 TFT
+Added Member To Class: ClassName=Sheet1 Member=Component U2 ESP32-S3-DEVKITC-1U-N8R8
+Add Class Member: Failed to add class member : Component U3 M98375
